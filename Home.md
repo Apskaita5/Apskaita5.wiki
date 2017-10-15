@@ -8,7 +8,7 @@
 <ul>
   <li><strong><a href="https://github.com/Apskaita5/Apskaita5/wiki/Apskaita5-Galimybės"> Programos galimybės</a>.</strong></li>
   <li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Apskaita5-techninės-charakteristikos">Programos techninės charakteristikos</a>.</li>
-<li><a href="https://www.dropbox.com/s/4vcf1t56e352pa5/Apskaita5%20vartotojo%20vadovas.epub?dl=1" target="_blank"> Instaliacinis paketas web serveriui</a>.</li>
+<li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Programos-techninis-palaikymas" target="_blank">Programos techninis palaikymas (pagalba)</a>.</li>
 <li><a href="https://www.dropbox.com/s/4vcf1t56e352pa5/Apskaita5%20vartotojo%20vadovas.epub?dl=1" target="_blank"> Vartotojo vadovas pdf formatu</a>.</li>
 <li><a href="https://www.dropbox.com/s/4vcf1t56e352pa5/Apskaita5%20vartotojo%20vadovas.epub?dl=1" target="_blank"> Vartotojo vadovas epub formatu</a>.</li>
   <li><a href="https://www.dropbox.com/s/4vcf1t56e352pa5/Apskaita5%20vartotojo%20vadovas.epub?dl=1" target="_blank">Senos versijos (Apskaita iki 2015 m.) instaliatorius</a>.</li>
