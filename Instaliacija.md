@@ -24,6 +24,6 @@
 <li>Turto apskaita\Ilgalaikio turto&nbsp;likučių perkėlimas: importuoti&nbsp;IT pradinius duomenis copy/paste būdu.&nbsp;</li>
 <li>Turto apskaita\Atsargų (prekių) sandėliai : susivesti prekių sandėlius.&nbsp;</li>
 <li>Turto apskaita\Prekių duomenų importas : persikelti prekių bendrus duomenis, rekomenduotina, copy/paste būdu.&nbsp;</li>
-<li>Turto apskaita\Prekių likučių perkėlimas : persikelti prekių likučius bazine valiuta pgl sandėlius, rekomenduotina, copy/paste būdu.&nbsp;<br /> <br /> Kontrahentų copy/paste instrukcija su paveiksliukais rasite&nbsp;<a title="Kontrahentų duomenų perkėlimo instrukcija" href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=apskaita5&amp;DownloadId=1408071" target="_blank">čia</a>. Visur kitur copy/paste principas yra identi&scaron;kas, skirsis tik stulpelių kiekiai, eili&scaron;kumas ir turiniai.&nbsp;</li>
+<li>Turto apskaita\Prekių likučių perkėlimas : persikelti prekių likučius bazine valiuta pgl sandėlius, rekomenduotina, copy/paste būdu.&nbsp;<br /> <br /> Kontrahentų ir kitų duomenų copy/paste instrukciją su paveiksliukais rasite vartotojo vadove.</li>
 </ol>
 <p>Atkreiptinas dėmesys, kad programoje paspaudus mygtuką (ar drop down mygtuko meniu), kuriuo prane&scaron;ama informacija apie reikalingą duomenų formatą, stulpelių seka taip pat yra nukopijuojama į clipboard'ą, t.y. atidarę excel ir paspaudus Paste gausite paruo&scaron;tą duomenų įkėlimui lentelę.</p>
