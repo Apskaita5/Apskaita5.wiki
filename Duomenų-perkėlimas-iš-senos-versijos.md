@@ -1,4 +1,3 @@
-<p><strong>Įmonės duomenų bazės perkėlimas i&scaron; senos versijos</strong></p>
 <div><em><strong>Perkelti visus įmonės duomenis i&scaron; senos į naują versiją įmanoma tik jei nebuvo naudota prekių apskaita.</strong></em></div>
 <div>&nbsp;</div>
 <div>Atkreiptinas dėmesys, kad ry&scaron;ium su euru nuo 2015&nbsp;metų reikės naujos įmonės (duomenų bazės), kurioje bus nauja bazinė valiuta ir į kurią bus perkeliama tik konvertuoti likučiai.</div>
