@@ -1,4 +1,3 @@
-<p><strong>Projekto apra&scaron;ymas</strong><br /> &nbsp;</p>
 <p>Apskaita5 - atvirojo kodo apskaitos programa para&scaron;yta pagal Lietuvos verslo apskaitos standartus.</p>
 <p>Be jokių abejonių, &scaron;i programa nepretenduoja į Rivilės ar Exaptos lygį. Jos tikslas yra tik smulkių ir vidutinių įmonių buhalterinė apskaita. Todėl jokių labai specializuotų ir sudėtingo vartojimo formų joje nėra ir nebus. Galbūt, jei bus tautos palaikymas, programoje atsiras ir keletas paprastų vadybos modulių.&nbsp;<br /> Mano idėja buvo tokia, kad bet koks buhalteris (būtent buhalteris, o ne pilietis, neturintis jokių žinių apie buhalteriją) galėtų dirbti &scaron;ia programa be papildomų apmokymų, prie&scaron;ingai nei su daugeliu komercinių variantų. O tai rei&scaron;kia minimalią formų specializaciją.</p>
 <p>&nbsp;</p>
@@ -6,13 +5,13 @@
 <br />
 <ul>
 <li><strong><a href="https://github.com/Apskaita5/Apskaita5/wiki/Apskaita5-Galimybės"> Programos galimybės</a>.</strong></li>
-<li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Apskaita5-techninės-charakteristikos">Programos techninės charakteristikos</a>.</li>
-<li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Programos-techninis-palaikymas">Programos techninis palaikymas (pagalba)</a>.</li>
-<li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Parama">Norintems paremti</a>.</li>
-<li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Instaliacija">Instaliacija ir darbo pradžia</a>.</li>
-<li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Pagrindiniai-programos-valdymo-principai">Programos valdymo principai</a>.</li>
-<li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Web-hostingas">Programos web hostingas (talpinimas "debesyje")</a>.</li>
-<li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Darbas-linux-aplinkoje">Darbas linux aplinkoje</a>.</li>
-<li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Duomenų-perkėlimas-iš-senos-versijos">Duomenų perkėlimas iš senos versijos (iki 2015 m.)</a>.</li>
-<li><a href="https://github.com/Apskaita5/Apskaita5/wiki/DUK">Dažniausiai užduodami klausimai</a>.</li>
+<li><strong><a href="https://github.com/Apskaita5/Apskaita5/wiki/Apskaita5-techninės-charakteristikos">Programos techninės charakteristikos</a>.</strong></li>
+<li><strong><a href="https://github.com/Apskaita5/Apskaita5/wiki/Programos-techninis-palaikymas">Programos techninis palaikymas (pagalba)</a>.</strong></li>
+<li><strong><a href="https://github.com/Apskaita5/Apskaita5/wiki/Parama">Norintems paremti</a>.</strong></li>
+<li><strong><a href="https://github.com/Apskaita5/Apskaita5/wiki/Instaliacija">Instaliacija ir darbo pradžia</a>.</strong></li>
+<li><strong><a href="https://github.com/Apskaita5/Apskaita5/wiki/Pagrindiniai-programos-valdymo-principai">Programos valdymo principai</a>.</strong></li>
+<li><strong><a href="https://github.com/Apskaita5/Apskaita5/wiki/Web-hostingas">Programos web hostingas (talpinimas "debesyje")</a>.</strong></li>
+<li><strong><a href="https://github.com/Apskaita5/Apskaita5/wiki/Darbas-linux-aplinkoje">Darbas linux aplinkoje</a>.</strong></li>
+<li><strong><a href="https://github.com/Apskaita5/Apskaita5/wiki/Duomenų-perkėlimas-iš-senos-versijos">Duomenų perkėlimas iš senos versijos (iki 2015 m.)</a>.</strong></li>
+<li><strong><a href="https://github.com/Apskaita5/Apskaita5/wiki/DUK">Dažniausiai užduodami klausimai</a>.</strong></li>
 </ul>
