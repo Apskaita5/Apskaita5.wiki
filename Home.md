@@ -10,7 +10,7 @@
   <li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Apskaita5-techninės-charakteristikos">Programos techninės charakteristikos</a>.</li>
 <li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Programos-techninis-palaikymas">Programos techninis palaikymas (pagalba)</a>.</li>
 <li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Parama">Norintems paremti</a>.</li>
-<li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Instaliacija">Instaliacija</a>.</li>
+<li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Instaliacija">Instaliacija ir darbo pradžia</a>.</li>
   <li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Pagrindiniai-programos-valdymo-principai">Programos valdymo principai</a>.</li>
 </ul>
 
