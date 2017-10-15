@@ -1,7 +1,20 @@
 <p><strong>Projekto apra&scaron;ymas</strong><br /> &nbsp;</p>
 <p>Apskaita5 - atvirojo kodo apskaitos programa para&scaron;yta pagal Lietuvos verslo apskaitos standartus.</p>
-<p>Be jokių abejonių, &scaron;i programa nepretenduoja į Rivilės ar Exaptos lygį. Jos tikslas yra tik smulkių ir vidutinių įmonių buhalterinė apskaita. Todėl jokių labai specializuotų ir sudėtingo vartojimo formų joje nėra ir nebus. Galbūt, jei bus tautos palaikymas, programoje atsiras ir keletas paprastų vadybos modulių.&nbsp;<br /> Mano idėja buvo tokia, kad bet koks buhalteris galėtų dirbti &scaron;ia programa be papildomų apmokymų, prie&scaron;ingai nei su daugeliu komercinių variantų. O tai rei&scaron;kia minimalią formų specializaciją.</p>
+<p>Be jokių abejonių, &scaron;i programa nepretenduoja į Rivilės ar Exaptos lygį. Jos tikslas yra tik smulkių ir vidutinių įmonių buhalterinė apskaita. Todėl jokių labai specializuotų ir sudėtingo vartojimo formų joje nėra ir nebus. Galbūt, jei bus tautos palaikymas, programoje atsiras ir keletas paprastų vadybos modulių.&nbsp;<br /> Mano idėja buvo tokia, kad bet koks buhalteris (būtent buhalteris, o ne pilietis, neturintis jokių žinių apie buhalteriją) galėtų dirbti &scaron;ia programa be papildomų apmokymų, prie&scaron;ingai nei su daugeliu komercinių variantų. O tai rei&scaron;kia minimalią formų specializaciją.</p>
+<p>&nbsp;</p>
 <p>Programos forumas -&nbsp;<a title="tax.lt" href="http://www.tax.lt/temos/12748-nemokama-apskaitos-programa" target="_blank">tax.lt</a></p>
+<br />
+<br />
+<p><strong>ATSISIUNTIMAI:</strong><br /> 
+<ul>
+  <li><strong><a href="https://github.com/Apskaita5/Apskaita5/raw/master/Bin/Apskaita5_setup_full.exe" target="_blank"> Apskaita 5 instaliatorius (rekomenduojamas)</a>.</strong></li>
+  <li><a href="https://github.com/Apskaita5/Apskaita5/raw/master/Bin/Apskaita5Portable.exe" target="_blank"> Apskaita 5 selfextracting archyvas naudojimui be instaliacijos (parsisiunčiate, išarchyvuojate (7Zip), pasileidžiate, naudojate)</a>.</li>
+<li><a href="https://www.dropbox.com/s/4vcf1t56e352pa5/Apskaita5%20vartotojo%20vadovas.epub?dl=1" target="_blank"> Instaliacinis paketas web serveriui</a>.</li>
+<li><a href="https://www.dropbox.com/s/4vcf1t56e352pa5/Apskaita5%20vartotojo%20vadovas.epub?dl=1" target="_blank"> Vartotojo vadovas pdf formatu</a>.</li>
+<li><a href="https://www.dropbox.com/s/4vcf1t56e352pa5/Apskaita5%20vartotojo%20vadovas.epub?dl=1" target="_blank"> Vartotojo vadovas epub formatu</a>.</li>
+  <li><a href="https://www.dropbox.com/s/4vcf1t56e352pa5/Apskaita5%20vartotojo%20vadovas.epub?dl=1" target="_blank">Senos versijos (Apskaita iki 2015 m.) instaliatorius</a>.</li>
+</ul>
+
 <p>Programos apra&scaron;ymas (nei&scaron;baigtas) čia: <a href="https://www.dropbox.com/s/4vcf1t56e352pa5/Apskaita5%20vartotojo%20vadovas.epub?dl=1" target="_blank"> Apskaita 5 vartotojo vadovas pdf formatu</a>.</p>
 <p>&nbsp;</p>
 <p><strong>Galimybės</strong></p>
