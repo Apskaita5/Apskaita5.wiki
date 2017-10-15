@@ -14,5 +14,5 @@
 <li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Web-hostingas">Programos web hostingas (talpinimas "debesyje")</a>.</li>
 <li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Darbas-linux-aplinkoje">Darbas linux aplinkoje</a>.</li>
 <li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Duomenų-perkėlimas-iš-senos-versijos">Duomenų perkėlimas iš senos versijos (iki 2015 m.)</a>.</li>
-<li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Duomenų-perkėlimas-iš-senos-versijos">Dažniausiai užduodami klausimai</a>.</li>
+<li><a href="https://github.com/Apskaita5/Apskaita5/wiki/DUK">Dažniausiai užduodami klausimai</a>.</li>
 </ul>
