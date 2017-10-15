@@ -6,112 +6,19 @@
 <br />
 <br />
 <ul>
-  <li><strong><a href="https://github.com/Apskaita5/Apskaita5/wiki/Apskaita5-Galimybės"> Programos galimybės</a>.</strong></li>
-  <li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Apskaita5-techninės-charakteristikos">Programos techninės charakteristikos</a>.</li>
+<li><strong><a href="https://github.com/Apskaita5/Apskaita5/wiki/Apskaita5-Galimybės"> Programos galimybės</a>.</strong></li>
+<li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Apskaita5-techninės-charakteristikos">Programos techninės charakteristikos</a>.</li>
 <li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Programos-techninis-palaikymas">Programos techninis palaikymas (pagalba)</a>.</li>
 <li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Parama">Norintems paremti</a>.</li>
 <li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Instaliacija">Instaliacija ir darbo pradžia</a>.</li>
-  <li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Pagrindiniai-programos-valdymo-principai">Programos valdymo principai</a>.</li>
+<li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Pagrindiniai-programos-valdymo-principai">Programos valdymo principai</a>.</li>
+<li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Web-hostingas">Programos web hostingas (talpinimas "debesyje")</a>.</li>
+
+
 </ul>
 
 <p>&nbsp;</p>
-<p><strong>Galimybės</strong></p>
-<p>Programoje i&scaron;skiriami penki stambūs moduliai (pagal pagrindinio meniu skyrius pagrindinio lango vir&scaron;uje):</p>
-<ol>
-<li>Duomenys - apima įmonės duomenis, naudojamas įmonės dokumentų serijas, sąskaitų planą, kontrahentų sąra&scaron;ą (pirkėjai/tiekėjai/kiti) ir bendrojo žurnalo operacijas.</li>
-<li>Dokumentai - apima kasos dokumentus, piniginių lė&scaron;ų apyvartos ataskaitą (be kita ko pateikiamą ir kasos knygos formatu), sąskaitų - faktūrų registravimą\i&scaron;ra&scaron;ymą, sąskaitų - faktūrų registrą, paslaugų katalogą ir formą banko sąskaitos duomenų importui i&scaron; e-bankų formatais LITAS, ISO arba copy/paste būdu i&scaron; bet kokių kitų &scaron;altinių. &Scaron;iame modulyje palaikomos valiutos.</li>
-<li>Turto apskaita - apima ilgalaikio turto įsigijimą, katalogą, operacijas, masines operacijas, trumpalaikio turto (atsargų\prekių) katalogą, operacijas, masines operacijas, gamybos kalkuliacijas.</li>
-<li>Darbuotojai - apima darbuotojų, darbo sutarčių, jų pakeitimų sąra&scaron;us, jų statuso istoriją, darbo laiko, avanso ir darbo užmokesčio žiniara&scaron;čius, kitų i&scaron;mokų gyventojams sąra&scaron;ą ir SODROS bei GPM deklaracijas.</li>
-<li>Ataskaitos - kol kas apima tik fin. atskaitomybę (generuojama automati&scaron;kai i&scaron; BŽ duomenų), skolų žiniara&scaron;čius (su ir be nepadengtų dokumentų), paslaugų pirkimo/pardavimo ataskaitą ir PVM deklaraciją (pastaroji meniu randasi prie dokumentų).&nbsp;Taip pat yra galimybė patiems susikurti reikalingas ataskaitas ir jas įkelti į programą (rdl formatu, reikalingos SQL ir grafinio dizaino aplinkų žinios).</li>
-</ol>
-<p>&nbsp;</p>
-<p><strong>Apribojimai</strong></p>
-<ul>
-<li>Tai i&scaron;imtinai buhalterinės apskaitos programa, joje nėra jokių verslo valdymo funkcijų. I&scaron; kitos pusės, yra principinė galimybė integruoti programą su trečiųjų &scaron;alių verslo valdymo sistemomis.</li>
-<li>Neturi darbo laiko planavimo funkcionalumo (tik "tabelį"), t.y. nėra grafikų, užduočių valdymo ir pan.</li>
-<li>Nepalaiko logistikos (važtara&scaron;čiai ir pan.).</li>
-<li>Teigtina, nebūtų prasminga naudoti, jei apskaitos operacijų kiekis vienoje įmonėje vir&scaron;ija 20.000 per metus. Tokiais atvejais reikalingos papildomos duomenų apdorojimo&nbsp;technologijos, kurios neproporcingai apsunkintų bazinį variantą.</li>
-</ul>
-<p>&nbsp;</p>
-<p><strong>Programos techninės charakteristikos</strong></p>
-<p>&nbsp;<br /> Programa yra para&scaron;yta .NET 3.5 (serveris - 2.0)&nbsp;ir <a title="CSLA.NET" href="http://www.lhotka.net/cslanet/" target="_blank"> CSLA.NET</a> (v. 3.5 kol kas) bazėje ir atitinkamai palaiko visas &scaron;io framework'o komunikacijos technologijas:</p>
-<ul>
-<li>Be jokio serverio (naudojamas integruotas SQLite failinis serveris);</li>
-<li>Tiesiogiai su MySQL serveriu;</li>
-<li>Enterprise Services;</li>
-<li>Remoting;</li>
-<li>Webservice.</li>
-</ul>
-<p>Praktiniais tikslais rekomenduotina naudoti programą be serverio arba per webservice, instaliuojamą serveryje ASP.NET aplinkoje (i&scaron; esmės taip pat, kaip įmonės internetinis puslapis).</p>
-<p>&nbsp;</p>
-<p><strong>Programos techninis palaikymas</strong>&nbsp;</p>
-<p>Programos autorius (esantis viename fiziniame egzemplioriuje) neteikia bendro pobūdžio IT paslaugų, įskaitant programos instaliavimą, perkėlimą, duomenų perkėlimą ir t.t.</p>
-<p>Jei norite pagalbos komerciniais pagrindais, tokią pagalbą tikrai gali suteikti bet kokia IT priežiūros ir konsultavimo paslaugas teikianti įmonė. Visi specifiniai techniniai programos klausimai (o jų yra labai labai nedaug) yra aptarti &scaron;iame puslapyje.</p>
-<p>&nbsp;</p>
-<p><strong>Parama</strong></p>
-<p>Norintys paremti programą gali pervesti paramą:&nbsp;</p>
-<p><a title="Nacionalinė Buhalterių Asociacija" href="http://www.nbasociacija.lt" target="_blank">Nacionalinė Buhalterių Asociacija</a></p>
-<p>Į.k. 302317842</p>
-<p>LT613500010001845330,&nbsp;EVP International UAB</p>
-<p><em><strong>Mokėjimo paskirtyje būtinai nurodykite Apskaita5.</strong></em></p>
-<p>&nbsp;</p>
-<p><strong>Instaliacija</strong></p>
-<p>Parsisiųskite instaliacinį failą ir jį paleiskite, kelis kartus paspauskite NEXT.</p>
-<p>Taip pat galite naudoti standalone versiją, kuri nereikalauja jokio instaliavimo. Pateikiams failas yra 7zip selfextracting archyvas, kuris paprasčiausiai i&scaron;archyvuos programos failus jūsų pasirinktoje vietoje.</p>
-<p>Jei instaliuojama Win XP aplinkoje, papildomai gali tekti instaliuoti <a title=".NET" href="https://www.microsoft.com/en-us/download/details.aspx?id=21" target="_blank"> .NET</a> &nbsp;platformą.</p>
-<p>&nbsp;</p>
-<p><strong>Darbo pradžia</strong></p>
-<p>Pirmą kartą pasileidę programą, jei neketinama jungtis prie jokių nutolusių serverių, spauskite mygtuką "Be Serverio". Norint, kad programa ateityje neberodytų login formos ją paleidžiant, nueikite Bendras\Programos nustatymai ir uždėkite varnelę "Nerodyti nuotolinio prisijungimo".</p>
-<p>Jei ketinate naudotis nutolusiu serveriu, prisijungimo duomenis jums turi pasakyti atitinkamo serverio administratorius.&nbsp;</p>
-<p>&nbsp;</p>
-<p><strong>Pagrindiniai programos valdymo principai tokie:</strong></p>
-<ul>
-<li>Beveik visose lentelėse su de&scaron;iniu pelės mygtuku paspaudę ant bet kurio stulpelio pavadinimo galėsite pasirikti matomus/paslėptus stulpelius. Taip pat leidžiama su pele keisti stulpelių i&scaron;sidėstymą (drag &amp; drop metodu) bei plotį (<em>jei &nbsp;Bendras\Programos nustatymai neuždėta varnelė ant automati&scaron;kai keisti stulpelių plotį</em>):</li>
-</ul>
-<p><img src="http://i64.tinypic.com/ej61z.jpg" alt="Su de&scaron;iniu pelės mygtuku paclickinus ant lentelės antra&scaron;tės" width="600" height="437" /></p>
-<p><img src="http://i64.tinypic.com/ftocx5.jpg" alt="Su de&scaron;iniu pelės mygtuku &quot;ne&scaron;ant&quot; stulpelį" width="600" height="436" /></p>
-<ul>
-<li>Beveik visose lentelėse su de&scaron;iniu pelės mygtuku paspaudę ant bet kurio stulpelio pavadinimo galėsite: pažiūrėti lentelėje esančių skaičių sumas (ar kitokius agreguotus duomenis); eksportuoti lentelės duomenis į excelį, clipboardą, csv ar html failus; spausdinti lentelę.</li>
-<li>Norėdami atidaryti, keisti, i&scaron;trinti ir pan. bet kokioje readonly lentelėje (pvz., bendrojo žurnalo ataskaitoje) matomus įra&scaron;us/dokumentus, juos paclickinkite.</li>
-<li>Norėdami i&scaron;trinti tiesiogiai redaguojamoje lentelėje (pvz., eilučių lentelė sąskaitos faktūros formoje, sąskaitų plano forma) eilutę, ją pasirinkite (galite pasirinkti ir kelias eilutes, jei renkantis su pele laikysite paspaustą Ctrl mygtuką) ir spauskite mygtuką Del (arba "-").</li>
-<li>Norėdami tiesiogiai redaguojamoje lentelėje pridėti naują eilutę, pasirinkite lentelę (pvz., bet kurioje vietoje paspaudę pele) ir spauskite mygtuką Ins arba +. Nauja eilutė bus pridėta lentelės gale.</li>
-<li>Tiesiogiai redaguojamų lentelių redagavimas standarti&scaron;kai pradedamas vieną kartą pele paspaudus norimą redaguoti laukelį. Jei kam nepatogu, prie programos nustatymų yra varnelė redaguoti po doubleclick. Taip pat pradėti redaguoti galima klaviatūros F2 mygtuku.</li>
-</ul>
-<p><br /> <strong>Pradedant dirbti su įmone veiksmų seka tokia: </strong></p>
-<ol>
-<li>Susikuriat įmonę (detaliau nėra ką ai&scaron;kinti, forma visi&scaron;kai ai&scaron;ki); <strong>Atkreiptinas dėmesys į bazinę valiutą - jos vėliau keisti nebus leidžiama.</strong></li>
-<li>Einate Ataskaitos\Fin. atskaitomybės struktūra, čia galite arba susikurti savo balanso bei pelno (nuostolio) ataskaitų struktūras, arba įkrauti esamus struktūros &scaron;ablonus (jie yra programos instaliacijos vietoje). Jei norite susikurti savo fin. atskaitomybės struktūrą, atsidarote mano minėtus &scaron;ablonų failus, pasižiūrite kokiu principu konstruojama &scaron;ių ataskaitų struktūra ir ją koreguojate arba perdarote nuo nulio.</li>
-<li>Einate Duomenys\Sąskaitų planas, čia galite susivesti savo sąskaitų planą, importuoti sąskaitų plano duomenis copy/paste būdu arba įkelti esamus sąskaitų plano &scaron;ablonus (jie yra programos instaliacijos vietoje).&nbsp;</li>
-<li>Jei įkėlėte&nbsp;sąskaitų planą i&scaron; &scaron;ablono failo, dauguma darbui reikalingų nustatymų jau bus nustatyti automati&scaron;kai. Jei sąskaitų planą kūrėte rankiniu būdu ar importavote, nustatymus būtina suvesti formoje Duomenys\Įmonės duomenys.&nbsp;</li>
-</ol>
-<p>&nbsp;</p>
-<p><strong>Likučių perkėlimo seka</strong></p>
-<ol>
-<li>Ataskaitos\Fin. atskaitomybės struktūra : pasidaryti fin atskaitomybės struktūrą. Jei ji tipinė, tada įsikelti esamą &scaron;abloną.&nbsp;</li>
-<li>Duomenys\Sąskaitų planas : persikelti sąskaitų planą, rekomenduotina, copy/paste būdu, priskirti kiekvienai sąskaitai reikiamą finansinės atskaitomybės eilutę.&nbsp;</li>
-<li>Duomenys\Įmonės duomenys : susivesti įmonės bendrus duomenis (ypač sąskaitų prefiksus, standartines sąskaitas ir tarifus), jei reikia, taip pat regioninius.&nbsp;</li>
-<li>Duomenys\Analitikos duomenys\Kontrahentų importas : persikelti kontrahentus, rekomenduotina, copy/paste būdu.&nbsp;</li>
-<li>Duomenys\Bendras\Likučių perkėlimas : persikelti BŽ likučius&nbsp;bazine valiuta.&nbsp;</li>
-<li>Dokumentai\Piniginės lė&scaron;os\Piniginių lė&scaron;ų sąskaitos : susivesti lė&scaron;ų apskaitos sąskaitas (banko, kasos, kortelių ir pan.) nurodant jų likučius atitinkamos sąskaitos valiuta. Likutį privalu nurodyti ir tai atvejais, kai sąskaitos valiuta sutampa su bazine valiuta.</li>
-<li>Turto apskaita\Ilgalaikio turto&nbsp;likučių perkėlimas: importuoti&nbsp;IT pradinius duomenis copy/paste būdu.&nbsp;</li>
-<li>Turto apskaita\Atsargų (prekių) sandėliai : susivesti prekių sandėlius.&nbsp;</li>
-<li>Turto apskaita\Prekių duomenų importas : persikelti prekių bendrus duomenis, rekomenduotina, copy/paste būdu.&nbsp;</li>
-<li>Turto apskaita\Prekių likučių perkėlimas : persikelti prekių likučius bazine valiuta pgl sandėlius, rekomenduotina, copy/paste būdu.&nbsp;<br /> <br /> Kontrahentų copy/paste instrukcija su paveiksliukais rasite&nbsp;<a title="Kontrahentų duomenų perkėlimo instrukcija" href="http://download-codeplex.sec.s-msft.com/Download?ProjectName=apskaita5&amp;DownloadId=1408071" target="_blank">čia</a>. Visur kitur copy/paste principas yra identi&scaron;kas, skirsis tik stulpelių kiekiai, eili&scaron;kumas ir turiniai.&nbsp;</li>
-</ol>
-<p>Atkreiptinas dėmesys, kad programoje paspaudus mygtuką (ar drop down mygtuko meniu), kuriuo prane&scaron;ama informacija apie reikalingą duomenų formatą, stulpelių seka taip pat yra nukopijuojama į clipboard'ą, t.y. atidarę excel ir paspaudus Paste gausite paruo&scaron;tą duomenų įkėlimui lentelę.</p>
-<p>&nbsp;</p>
-<p><strong>Web hostingas</strong></p>
-<p>Programą galima hostinti web serveryje, atitinkančiame &scaron;iuos esminius reikalavimus:</p>
-<ul>
-<li>ASP.NET aplinka, versija 2;</li>
-<li>MySQL serveris nejautrus didžiosioms mažosioms raidėms (case insensitive).</li>
-<li>Prieinama mažiausiai dvi MySQL duomenų bazės (viena programos vidinėms reikmėms, viena įmonės);</li>
-<li>MySQL duomenų bazių pavadinimų ribojimai turi leisti naudoti visoms duomenų bazėms vienodą pradžią ir laisvai pasirenkamą galūnę, e.g. &nbsp;user014698_apskasec, user014698_apskaita01,&nbsp; user014698_apskaita02 ir t.t. Naudotinas pavadinimo &scaron;ablonas nustatomas web.config faile, eilutė naming convention. Auk&scaron;čiau nurodyto pavyzdžio atveju &scaron;io nustatymo reik&scaron;mė bus "user014698_apskaita". Sisteminės (saugumo) duomenų bazės scriptas yra instaliaciniame pakete. Įmonės duomenų bazės scriptą galima gauti i&scaron; programos Bendras\Sistemos redaktoriai\DB struktūros redaktorius.</li>
-<li>Prie visų MySQL duomenų bazių turi būti prieiga per viena connectionString (web.config faile ).</li>
-</ul>
-<p>&Scaron;iuo metu mano patikrinti komerciniai hostingo tiekėjai (pageidaujantys būti įtrauktais gali kreiptis):</p>
-<p>- windowshostingas.lt - &scaron;itie pasiruo&scaron;ę teikti mano programos hostinimą "out of the box", t.y. patys viską paruo&scaron;ia naudojimui ir rūpinasi atnaujinimu. Kainodaros nežinau, bet kokiu atveju, mano supratimu, jų kaina neturėtų vir&scaron;yti keliolikos eurų mėnesiui.&nbsp;<br /> - balticservers.com - &scaron;itie tiesiog nuomuoja web serverius, neteikia programos instaliavimo ir priežiūros, taip pat, mano akimis, pobrangiai, nori apie 40 eurų mėnesiui. Manyčiau, kad jų pasiūlymas svarstytinas, jei serverį ketinate naudoti ne tik buh programai, bet ir kitais tikslais (įmonės web puslapis, ftp serveris ir pan.). Pliusas - laisvė ir didelės galimybės, minusas - kaina ir palaikymo trūkumas. Programai su labai labai dideliu kaupu pakanka pačios paprasčiausios (ir atitinkamai pigiausios) jų siūlomo serverio konfiguracijos.</p>
-<p>-&nbsp;viphost.lt - &scaron;itie teikia originalią paslaugą - virtualų kompiuterį - prie kurio galima prisijungti inetu (remote desktop) ir dirbti kaip paprastame kompiuteryje. Jame be kita ko gali būti ir Apskaita5. Tik &scaron;iuo atveju kaip ir paprasto kompiuterio atveju nebus galimybės dirbti keletui vartotojų vienu metu. Mokestis abonentinis mėnesinis apie 7,5 EUR.</p>
+
 <p>&nbsp;</p>
 <p><strong>Įmonės duomenų bazės perkėlimas i&scaron; senos versijos</strong></p>
 <div><em><strong>Perkelti visus įmonės duomenis i&scaron; senos į naują versiją įmanoma tik jei nebuvo naudota prekių apskaita.</strong></em></div>
