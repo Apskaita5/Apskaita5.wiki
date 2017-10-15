@@ -11,7 +11,7 @@
 <li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Programos-techninis-palaikymas">Programos techninis palaikymas (pagalba)</a>.</li>
 <li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Parama">Norintems paremti</a>.</li>
 <li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Instaliacija">Instaliacija</a>.</li>
-  <li><a href="https://www.dropbox.com/s/4vcf1t56e352pa5/Apskaita5%20vartotojo%20vadovas.epub?dl=1" target="_blank">Senos versijos (Apskaita iki 2015 m.) instaliatorius</a>.</li>
+  <li><a href="https://github.com/Apskaita5/Apskaita5/wiki/Pagrindiniai-programos-valdymo-principai">Programos valdymo principai</a>.</li>
 </ul>
 
 <p>&nbsp;</p>
