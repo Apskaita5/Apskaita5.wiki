@@ -15,7 +15,6 @@
   <li><a href="https://www.dropbox.com/s/4vcf1t56e352pa5/Apskaita5%20vartotojo%20vadovas.epub?dl=1" target="_blank">Senos versijos (Apskaita iki 2015 m.) instaliatorius</a>.</li>
 </ul>
 
-<p>Programos apra&scaron;ymas (nei&scaron;baigtas) čia: <a href="https://www.dropbox.com/s/4vcf1t56e352pa5/Apskaita5%20vartotojo%20vadovas.epub?dl=1" target="_blank"> Apskaita 5 vartotojo vadovas pdf formatu</a>.</p>
 <p>&nbsp;</p>
 <p><strong>Galimybės</strong></p>
 <p>Programoje i&scaron;skiriami penki stambūs moduliai (pagal pagrindinio meniu skyrius pagrindinio lango vir&scaron;uje):</p>
