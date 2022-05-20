@@ -5,6 +5,9 @@
 <br />
 <p>Programos chat'as viber'yje  -&nbsp;<a title="Viber Community" href="https://invite.viber.com/?g2=AQBvgnZoDaLz3kpuj5ca9GEINGbtD%2Fs8KjFBu1ZN3%2FVZ1P6aFXIVlB8Er2guvreQ">Apskaita5 Viber Community</a></p>
 <br />
+<p>Mokama techninė pagalba: <a href="https://www.simplit.lt/lt/pagalba/">Simplit.lt</a>,
+<a href="mailto:pagalba@simplit.lt">pagalba@simplit.lt</a>, tel. <a href="tel:+37052031554">+37052031554</a></p>
+<br />
 <ul>
 <li><strong><a href="https://github.com/Apskaita5/Apskaita5/wiki/Apskaita5-Galimybės"> Programos galimybės</a>.</strong></li>
 <li><strong><a href="https://github.com/Apskaita5/Apskaita5/wiki/Apskaita5-techninės-charakteristikos">Programos techninės charakteristikos</a>.</strong></li>
